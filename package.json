@@ -11,7 +11,7 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
